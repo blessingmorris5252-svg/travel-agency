@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wayfarer Travel Agency | Destinations, Packages & Visa Help</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <a class="logo" href="#home">Wayfarer</a>
+  <nav aria-label="Main">
+    <a href="#destinations">Destinations</a>
+    <a href="#packages">Packages</a>
+    <a href="#visa">Visa info</a>
+    <a href="#about">About</a>
+    <a href="#enquiry">Enquire</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOMEPAGE -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Your next trip, planned by people who have been there.</h1>
+      <p>Browse destinations, compare ready-made packages, check visa steps and send us an enquiry. We reply within one working day.</p>
+      <a class="btn" href="#packages">See packages</a>
+      <a class="btn btn-ghost" href="#enquiry">Ask about a trip</a>
+    </div>
+    <ul class="hero-stats" aria-label="Agency highlights">
+      <li><strong>40+</strong> destinations</li>
+      <li><strong>5</strong> regions covered</li>
+      <li><strong>12 yrs</strong> arranging trips</li>
+    </ul>
+  </section>
+
+  <!-- DESTINATION CATALOG -->
+  <section id="destinations" class="section">
+    <h2>Destination catalog</h2>
+    <p class="lead">Places our travellers ask for most, with the best time to go.</p>
+    <div class="grid">
+      <article class="card dest zanzibar"><div class="dest-label">Africa</div><h3>Zanzibar, Tanzania</h3><p>White beaches, spice farms and Stone Town. Best: June to October.</p></article>
+      <article class="card dest capetown"><div class="dest-label">Africa</div><h3>Cape Town, South Africa</h3><p>Table Mountain, wine country and coastal drives. Best: November to March.</p></article>
+      <article class="card dest lisbon"><div class="dest-label">Europe</div><h3>Lisbon, Portugal</h3><p>Hilltop viewpoints, tram rides and custard tarts. Best: April to June.</p></article>
+      <article class="card dest bali"><div class="dest-label">Asia</div><h3>Bali, Indonesia</h3><p>Rice terraces, temples and surf beaches. Best: May to September.</p></article>
+      <article class="card dest newyork"><div class="dest-label">North America</div><h3>New York, USA</h3><p>Broadway, museums and Central Park. Best: September to November.</p></article>
+      <article class="card dest dubai"><div class="dest-label">Middle East</div><h3>Dubai, UAE</h3><p>Desert safaris, souks and record-breaking towers. Best: November to March.</p></article>
+    </div>
+  </section>
+
+  <!-- TRAVEL PACKAGES + FILTER -->
+  <section id="packages" class="section alt">
+    <h2>Travel packages</h2>
+    <p class="lead">Choose a region to narrow the list. Prices are per person, sharing a room.</p>
+
+    <div class="filters" role="group" aria-label="Filter packages by region">
+      <button class="filter-btn active" data-region="all" aria-pressed="true">All regions</button>
+      <button class="filter-btn" data-region="africa" aria-pressed="false">Africa</button>
+      <button class="filter-btn" data-region="europe" aria-pressed="false">Europe</button>
+      <button class="filter-btn" data-region="asia" aria-pressed="false">Asia</button>
+      <button class="filter-btn" data-region="north-america" aria-pressed="false">North America</button>
+      <button class="filter-btn" data-region="middle-east" aria-pressed="false">Middle East</button>
+    </div>
+    <p id="filter-status" class="status" aria-live="polite"></p>
+
+    <div class="grid" id="package-grid">
+      <article class="card package" data-region="africa"><span class="tag">Africa</span><h3>Zanzibar Beach Escape</h3><p>7 days. Beach resort, Stone Town tour, spice farm visit.</p><p class="price">From $1,450</p><button class="btn btn-small enquire-btn" data-package="Zanzibar Beach Escape">Enquire</button></article>
+      <article class="card package" data-region="africa"><span class="tag">Africa</span><h3>Cape Town &amp; Winelands</h3><p>8 days. City sights, Cape Peninsula, two wine estates.</p><p class="price">From $1,980</p><button class="btn btn-small enquire-btn" data-package="Cape Town & Winelands">Enquire</button></article>
+      <article class="card package" data-region="europe"><span class="tag">Europe</span><h3>Lisbon &amp; Porto</h3><p>6 days. Boutique hotels, river cruise, port tasting.</p><p class="price">From $1,320</p><button class="btn btn-small enquire-btn" data-package="Lisbon & Porto">Enquire</button></article>
+      <article class="card package" data-region="europe"><span class="tag">Europe</span><h3>Italian Classics</h3><p>9 days. Rome, Florence and Venice with fast-track museum entry.</p><p class="price">From $2,450</p><button class="btn btn-small enquire-btn" data-package="Italian Classics">Enquire</button></article>
+      <article class="card package" data-region="asia"><span class="tag">Asia</span><h3>Bali Retreat</h3><p>8 days. Villa stay, temple tour, cooking class.</p><p class="price">From $1,690</p><button class="btn btn-small enquire-btn" data-package="Bali Retreat">Enquire</button></article>
+      <article class="card package" data-region="asia"><span class="tag">Asia</span><h3>Kyoto &amp; Tokyo</h3><p>10 days. Bullet train pass, guided temple walks, city stays.</p><p class="price">From $2,900</p><button class="btn btn-small enquire-btn" data-package="Kyoto & Tokyo">Enquire</button></article>
+      <article class="card package" data-region="north-america"><span class="tag">North America</span><h3>New York City Break</h3><p>5 days. Central hotel, Broadway ticket, museum pass.</p><p class="price">From $1,750</p><button class="btn btn-small enquire-btn" data-package="New York City Break">Enquire</button></article>
+      <article class="card package" data-region="middle-east"><span class="tag">Middle East</span><h3>Dubai Desert &amp; Skyline</h3><p>6 days. Desert safari, observation deck, marina dinner cruise.</p><p class="price">From $1,540</p><button class="btn btn-small enquire-btn" data-package="Dubai Desert & Skyline">Enquire</button></article>
+    </div>
+  </section>
+
+  <!-- VISA AND TRAVEL INFORMATION -->
+  <section id="visa" class="section">
+    <h2>Visa and travel information</h2>
+    <p class="lead">A general guide to what each destination usually asks for. Rules depend on your passport, so we confirm the details with you before you pay.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Destination</th><th>Usual route</th><th>Start applying</th></tr></thead>
+        <tbody>
+          <tr><td>Tanzania (Zanzibar)</td><td>Online e-visa</td><td>2 to 3 weeks before</td></tr>
+          <tr><td>South Africa</td><td>Visa application, depending on passport</td><td>6 to 8 weeks before</td></tr>
+          <tr><td>Portugal and Italy</td><td>Schengen visa</td><td>8 to 12 weeks before</td></tr>
+          <tr><td>Indonesia (Bali)</td><td>E-visa or visa on arrival</td><td>2 to 4 weeks before</td></tr>
+          <tr><td>Japan</td><td>Visa through embassy or consulate</td><td>6 to 8 weeks before</td></tr>
+          <tr><td>USA</td><td>Visitor visa with interview</td><td>3 months or more before</td></tr>
+          <tr><td>UAE (Dubai)</td><td>Tourist visa arranged online</td><td>2 to 4 weeks before</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <ul class="checklist">
+      <li>Passport valid for at least 6 months after your return date.</li>
+      <li>Proof of accommodation, return ticket and enough funds.</li>
+      <li>Travel insurance and any required vaccination certificates.</li>
+    </ul>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="section alt">
+    <h2>About Wayfarer</h2>
+    <div class="about">
+      <p>Wayfarer started as a two-person desk in Port Harcourt and now plans trips for families, couples and groups across five regions. Every package is built with local partners we have worked with for years, so what you read is what you get.</p>
+      <ul>
+        <li><strong>Licensed and insured.</strong> Your payments and bookings are protected.</li>
+        <li><strong>One point of contact.</strong> The same agent handles you from enquiry to return flight.</li>
+        <li><strong>Visa support included.</strong> We check documents and guide your application.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- BOOKING ENQUIRY FORM -->
+  <section id="enquiry" class="section">
+    <h2>Booking enquiry</h2>
+    <p class="lead">Tell us where you want to go. No payment is taken at this stage.</p>
+    <form id="enquiry-form" novalidate>
+      <div class="field"><label for="name">Full name</label><input id="name" name="name" type="text" required autocomplete="name"><span class="error" id="err-name"></span></div>
+      <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email"><span class="error" id="err-email"></span></div>
+      <div class="field"><label for="package">Package</label>
+        <select id="package" name="package" required>
+          <option value="">Choose a package</option>
+          <option>Zanzibar Beach Escape</option><option>Cape Town &amp; Winelands</option>
+          <option>Lisbon &amp; Porto</option><option>Italian Classics</option>
+          <option>Bali Retreat</option><option>Kyoto &amp; Tokyo</option>
+          <option>New York City Break</option><option>Dubai Desert &amp; Skyline</option>
+          <option>Custom trip</option>
+        </select><span class="error" id="err-package"></span></div>
+      <div class="field"><label for="travellers">Number of travellers</label><input id="travellers" name="travellers" type="number" min="1" max="30" value="2" required><span class="error" id="err-travellers"></span></div>
+      <div class="field"><label for="date">Preferred travel date</label><input id="date" name="date" type="date"></div>
+      <div class="field full"><label for="message">Anything else we should know?</label><textarea id="message" name="message" rows="4"></textarea></div>
+      <button class="btn" type="submit">Send enquiry</button>
+      <p id="form-success" class="success" role="status"></p>
+    </form>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <h2>Contact us</h2>
+    <div class="grid contact-grid">
+      <div class="card"><h3>Visit</h3><p>12 Aba Road, Port Harcourt, Rivers State</p></div>
+      <div class="card"><h3>Call or WhatsApp</h3><p>+234 800 000 0000</p></div>
+      <div class="card"><h3>Email</h3><p>hello@wayfarer.example</p></div>
+      <div class="card"><h3>Opening hours</h3><p>Monday to Friday, 9am to 5pm<br>Saturday, 10am to 2pm</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Wayfarer Travel Agency. Prices and visa notes are guides and may change.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
